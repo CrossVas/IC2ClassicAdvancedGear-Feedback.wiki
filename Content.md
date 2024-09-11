@@ -58,5 +58,6 @@ Electric Stats:
 - Energy Capacity: 100kEU
 - Transfer Rate: 1kEU
 - Tier: 1 (LV)
+
 Attracts items. Constantly drains 1 EU/second. Works in a configurable range.
 Can be place in `Charm` slot when `Curios` mod is present. 
