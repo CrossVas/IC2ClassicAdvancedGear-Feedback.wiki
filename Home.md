@@ -1,1 +1,1 @@
-Welcome to the IC2ClassicAdvancedGear-Feedback wiki!
+Welcome to the IC2ClassicAdvancedGear wiki!
