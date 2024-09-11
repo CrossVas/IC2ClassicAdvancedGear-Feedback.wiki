@@ -1,0 +1,1 @@
+Information about every item that Advanced Gears mod has.
